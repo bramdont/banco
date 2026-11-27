@@ -1,0 +1,121 @@
+{
+  "Socios": [
+    {
+      "Documento": "118-0000685-7",
+      "Nombre": "Luc\u00EDa Fern\u00E1ndez"
+    },
+    {
+      "Documento": "118-0000685-8",
+      "Nombre": "Mateo R\u00EDos"
+    },
+    {
+      "Documento": "118-0000685-9",
+      "Nombre": "Valentina Cruz"
+    }
+  ],
+  "Productos": [
+    {
+      "Tipo": "Nomina",
+      "Numero": "12345678",
+      "DocumentoPropietario": "118-0000685-7",
+      "Cupo": 0,
+      "Apuntes": [
+        {
+          "Fecha": "2026-10-01T09:00:00",
+          "Tipo": "Ingreso",
+          "Monto": 1500.00,
+          "Concepto": "Dep\u00F3sito inicial",
+          "ConSigno": 1500.00
+        },
+        {
+          "Fecha": "2026-10-05T12:30:00",
+          "Tipo": "Ingreso",
+          "Monto": 850.50,
+          "Concepto": "Pago de salario",
+          "ConSigno": 850.50
+        },
+        {
+          "Fecha": "2026-10-09T18:10:00",
+          "Tipo": "Egreso",
+          "Monto": 200.00,
+          "Concepto": "Compra de supermercado",
+          "ConSigno": -200.00
+        }
+      ]
+    },
+    {
+      "Tipo": "Meta",
+      "Numero": "12345687",
+      "DocumentoPropietario": "118-0000685-8",
+      "Cupo": 0,
+      "Apuntes": [
+        {
+          "Fecha": "2026-09-15T10:00:00",
+          "Tipo": "Ingreso",
+          "Monto": 3000.00,
+          "Concepto": "Dep\u00F3sito inicial",
+          "ConSigno": 3000.00
+        },
+        {
+          "Fecha": "2026-09-30T23:00:00",
+          "Tipo": "Rendimiento",
+          "Monto": 30.00,
+          "Concepto": "Inter\u00E9s mensual",
+          "ConSigno": 30.00
+        }
+      ]
+    },
+    {
+      "Tipo": "Nomina",
+      "Numero": "12345687",
+      "DocumentoPropietario": "118-0000685-8",
+      "Cupo": 0,
+      "Apuntes": [
+        {
+          "Fecha": "2026-10-02T08:45:00",
+          "Tipo": "Ingreso",
+          "Monto": 620.00,
+          "Concepto": "Dep\u00F3sito inicial",
+          "ConSigno": 620.00
+        },
+        {
+          "Fecha": "2026-10-12T16:20:00",
+          "Tipo": "Egreso",
+          "Monto": 75.25,
+          "Concepto": "Pago de servicios",
+          "ConSigno": -75.25
+        }
+      ]
+    },
+    {
+      "Tipo": "Credito",
+      "Numero": "55523147",
+      "DocumentoPropietario": "118-0000685-8",
+      "Cupo": 5000,
+      "Apuntes": [
+        {
+          "Fecha": "2026-10-20T11:15:00",
+          "Tipo": "Egreso",
+          "Monto": 1200.00,
+          "Concepto": "Compra de electrodom\u00E9stico",
+          "ConSigno": -1200.00
+        }
+      ]
+    },
+    {
+      "Tipo": "Meta",
+      "Numero": "69874563",
+      "DocumentoPropietario": "118-0000685-9",
+      "Cupo": 0,
+      "Apuntes": [
+        {
+          "Fecha": "2026-10-03T14:00:00",
+          "Tipo": "Ingreso",
+          "Monto": 5000.00,
+          "Concepto": "Dep\u00F3sito inicial",
+          "ConSigno": 5000.00
+        }
+      ]
+    }
+  ]
+}

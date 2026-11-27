@@ -1,0 +1,15 @@
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/bin/Debug/net10.0/datos_demo.json
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/bin/Debug/net10.0/Banco
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/bin/Debug/net10.0/Banco.deps.json
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/bin/Debug/net10.0/Banco.runtimeconfig.json
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/bin/Debug/net10.0/Banco.dll
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/bin/Debug/net10.0/Banco.pdb
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/obj/Debug/net10.0/Banco.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/obj/Debug/net10.0/Banco.AssemblyInfoInputs.cache
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/obj/Debug/net10.0/Banco.AssemblyInfo.cs
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/obj/Debug/net10.0/Banco.csproj.CoreCompileInputs.cache
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/obj/Debug/net10.0/Banco.dll
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/obj/Debug/net10.0/refint/Banco.dll
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/obj/Debug/net10.0/Banco.pdb
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/obj/Debug/net10.0/Banco.genruntimeconfig.cache
+/Users/bramdont/Downloads/Prog1/ProyectoBase/src/Banco/obj/Debug/net10.0/ref/Banco.dll
